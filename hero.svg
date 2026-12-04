@@ -26,10 +26,10 @@
     </linearGradient>
 
     <linearGradient id="mk-name-grad" x1="0%" y1="0%" x2="200%" y2="0%">
-      <stop offset="0%" stop-color="#00e5ff" />
-      <stop offset="35%" stop-color="#ffffff" />
-      <stop offset="65%" stop-color="#f2c97d" />
-      <stop offset="100%" stop-color="#00e5ff" />
+      <stop offset="0%" stop-color="#FFC0CB" />
+      <stop offset="35%" stop-color="#FFC0CB" />
+      <stop offset="65%" stop-color="#FFC0CB" />
+      <stop offset="100%" stop-color="#FFC0CB" />
       <animate attributeName="x1" values="0%;-100%;0%" dur="6s" repeatCount="indefinite" />
       <animate attributeName="x2" values="200%;100%;200%" dur="6s" repeatCount="indefinite" />
     </linearGradient>

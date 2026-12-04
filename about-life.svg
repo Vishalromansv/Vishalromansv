@@ -197,7 +197,7 @@
     <circle cx="550" cy="128" r="8" fill="none" stroke="#ff5e62" stroke-width="2" />
     <path d="M516 128 L527 110 L542 110 L550 128 M524 110 L535 128" fill="none" stroke="#ff5e62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
     <text x="584" y="102" fill="#ff5e62" font-size="10" font-weight="700" letter-spacing="1.2" class="ab-mono">PROTOCOL 03 // CRUISING</text>
-    <text x="584" y="123" fill="#ffffff" font-size="16" font-weight="700" class="ab-sans">Classic 350 Rides</text>
+    <text x="584" y="123" fill="#ffffff" font-size="16" font-weight="700" class="ab-sans">Bike Rides</text>
     <text x="584" y="143" fill="#9fb0c8" font-size="11.5" class="ab-sans">Road runs, wrenching &amp; weekend Bengaluru rides</text>
   </g>
 

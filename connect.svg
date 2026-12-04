@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 215" width="900" height="215" role="img" aria-label="Open Comms — Connect with Vishal Vishwakarma">
+  <defs>
+    <linearGradient id="cn-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080a11" />
+      <stop offset="55%" stop-color="#0d111d" />
+      <stop offset="100%" stop-color="#07090f" />
+    </linearGradient>
+
+    <linearGradient id="cn-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#f2c97d" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#b81d2a" stop-opacity="0.72" />
+    </linearGradient>
+
+    <radialGradient id="cn-beacon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#00e5ff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="cn-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#00e5ff" fill-opacity="0.09" />
+    </pattern>
+
+    <filter id="cn-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .cn-sans { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; }
+    .cn-mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; }
+
+    .cn-spin { animation: cnSpin 20s linear infinite; }
+    .cn-spin-rev { animation: cnSpinRev 13s linear infinite; }
+    @keyframes cnSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes cnSpinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+
+    .cn-nudge { animation: cnNudge 1.8s ease-in-out infinite; }
+    @keyframes cnNudge {
+      0%, 100% { transform: translateX(0); }
+      50%      { transform: translateX(4px); }
+    }
+
+    .cn-pulse { animation: cnPulse 2.4s ease-in-out infinite; }
+    @keyframes cnPulse { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+  </style>
+
+  
+  <rect width="900" height="215" rx="18" fill="url(#cn-bg)" />
+  <rect width="900" height="215" rx="18" fill="url(#cn-dots)" />
+  <rect x="1" y="1" width="898" height="213" rx="17" fill="none" stroke="url(#cn-border)" stroke-width="1.4" />
+
+  
+  <rect x="24" y="22" width="310" height="171" rx="12" fill="#0a0f1c" stroke="#00e5ff" stroke-opacity="0.22" />
+  <circle cx="179" cy="96" r="78" fill="url(#cn-beacon)" class="cn-pulse" />
+
+  <g transform="translate(179, 92)">
+    <g class="cn-spin">
+      <circle r="54" fill="none" stroke="#00e5ff" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="14 8 4 8" />
+    </g>
+    <g class="cn-spin-rev">
+      <circle r="38" fill="none" stroke="#f2c97d" stroke-opacity="0.48" stroke-width="1.4" stroke-dasharray="18 12" />
+    </g>
+    <polygon points="0,-20 18,12 -18,12" fill="#00e5ff" fill-opacity="0.16" stroke="#00e5ff" stroke-width="1.8" filter="url(#cn-glow)" />
+    <circle r="5" fill="#ffffff" filter="url(#cn-glow)" />
+  </g>
+
+  
+  <rect x="86" y="152" width="186" height="28" rx="14" fill="#00e5ff" fill-opacity="0.1" stroke="#00e5ff" stroke-opacity="0.65" />
+  <text x="179" y="170" text-anchor="middle" fill="#b8f8ff" font-size="12" font-weight="700" letter-spacing="0.8" class="cn-mono">@Vishalromansv</text>
+
+  
+  <text x="362" y="45" fill="#f2c97d" font-size="11" font-weight="700" letter-spacing="1.5" class="cn-mono">OPEN COMMS // ASSEMBLE</text>
+  <text x="362" y="68" fill="#ffffff" font-size="19" font-weight="800" class="cn-sans">Let's build something legendary.</text>
+
+  
+  <g transform="translate(362, 84)">
+    <rect width="248" height="48" rx="10" fill="#101626" stroke="#00e5ff" stroke-opacity="0.32" />
+    <circle cx="24" cy="24" r="12" fill="#00e5ff" fill-opacity="0.14" />
+    <text x="24" y="28" text-anchor="middle" fill="#00e5ff" font-size="11" font-weight="800" class="cn-mono">&lt;/&gt;</text>
+    <text x="46" y="21" fill="#ffffff" font-size="12.5" font-weight="700" class="cn-sans">GitHub</text>
+    <text x="46" y="37" fill="#8ea3bd" font-size="10.5" class="cn-mono">@Vishalromansv</text>
+    <text x="228" y="29" fill="#00e5ff" font-size="14" font-weight="700" class="cn-mono cn-nudge">→</text>
+  </g>
+
+  
+  <g transform="translate(624, 84)">
+    <rect width="248" height="48" rx="10" fill="#101626" stroke="#ff5e62" stroke-opacity="0.38" />
+    <circle cx="24" cy="24" r="12" fill="#e62429" fill-opacity="0.16" />
+    <text x="24" y="28" text-anchor="middle" fill="#ff5e62" font-size="12" font-weight="800" class="cn-mono">@</text>
+    <text x="46" y="21" fill="#ffffff" font-size="12.5" font-weight="700" class="cn-sans">Direct Comms</text>
+    <text x="46" y="37" fill="#8ea3bd" font-size="10.2" class="cn-mono">vishalsv944@gmail.com</text>
+    <text x="228" y="29" fill="#ff5e62" font-size="14" font-weight="700" class="cn-mono cn-nudge">→</text>
+  </g>
+
+  
+  <g transform="translate(362, 144)">
+    <rect width="248" height="48" rx="10" fill="#101626" stroke="#f2c97d" stroke-opacity="0.32" />
+    <circle cx="24" cy="24" r="12" fill="#f2c97d" fill-opacity="0.14" />
+    <text x="24" y="28" text-anchor="middle" fill="#f2c97d" font-size="12" font-weight="800" class="cn-mono">AI</text>
+    <text x="46" y="21" fill="#ffffff" font-size="12.5" font-weight="700" class="cn-sans">Project Collabs</text>
+    <text x="46" y="37" fill="#8ea3bd" font-size="10.5" class="cn-sans">AI/ML, Web &amp; Automation</text>
+    <text x="228" y="29" fill="#f2c97d" font-size="14" font-weight="700" class="cn-mono cn-nudge">→</text>
+  </g>
+
+  
+  <g transform="translate(624, 144)">
+    <rect width="248" height="48" rx="10" fill="#101626" stroke="#a78bfa" stroke-opacity="0.34" />
+    <circle cx="24" cy="24" r="12" fill="#a78bfa" fill-opacity="0.14" />
+    <text x="24" y="28" text-anchor="middle" fill="#c4b5fd" font-size="11" font-weight="800" class="cn-mono">IN</text>
+    <text x="46" y="21" fill="#ffffff" font-size="12.5" font-weight="700" class="cn-sans">Base of Ops</text>
+    <text x="46" y="37" fill="#8ea3bd" font-size="10.5" class="cn-sans">Bengaluru, India (IST)</text>
+    <text x="228" y="29" fill="#c4b5fd" font-size="14" font-weight="700" class="cn-mono cn-nudge">→</text>
+  </g>
+</svg>

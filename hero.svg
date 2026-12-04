@@ -230,7 +230,7 @@
   <rect x="1" y="1" width="898" height="308" rx="17" fill="none" stroke="url(#mk-border)" stroke-width="1.5" />
 
   
-  <path d="M 16 38 L 16 18 L 36 18" fill="none" stroke="#00e5ff" stroke-width="1.5" stroke-opacity="0.5" />
+  <path d="M 16 38 L 16 18 L 36 18" fill="none" stroke="#FFC0CB" stroke-width="1.5" stroke-opacity="0.5" />
   <path d="M 16 272 L 16 292 L 36 292" fill="none" stroke="#b81d2a" stroke-width="1.5" stroke-opacity="0.55" />
 
   

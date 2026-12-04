@@ -236,7 +236,7 @@
   
   <g class="mk-reveal">
     
-    <rect x="36" y="34" width="276" height="26" rx="13" fill="#00e5ff" fill-opacity="0.08" stroke="#00e5ff" stroke-opacity="0.38" stroke-width="1" />
+    <rect x="36" y="34" width="276" height="26" rx="13" fill="#FFC0CB" fill-opacity="0.08" stroke="#00e5ff" stroke-opacity="0.38" stroke-width="1" />
     <circle cx="51" cy="47" r="4" fill="#00e5ff" class="mk-pulse" filter="url(#mk-eye-glow)" />
     <text x="63" y="51" fill="#9ef7ff" font-size="10.5" font-weight="600" letter-spacing="1.1" class="mk-mono">STARK INITIATIVE // OPEN TO COLLABS</text>
 

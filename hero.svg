@@ -1,0 +1,473 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="900" height="310" role="img" aria-label="Vishal Vishwakarma — Stark HUD Hero Banner">
+  <defs>
+    
+    <linearGradient id="mk-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080a11" />
+      <stop offset="55%" stop-color="#0d111d" />
+      <stop offset="100%" stop-color="#07090f" />
+    </linearGradient>
+
+    <radialGradient id="mk-glow-cyan" cx="79%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.20" />
+      <stop offset="60%" stop-color="#00e5ff" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="mk-glow-red" cx="16%" cy="88%" r="36%">
+      <stop offset="0%" stop-color="#9e1420" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#9e1420" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="mk-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#d8b26e" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#b81d2a" stop-opacity="0.72" />
+    </linearGradient>
+
+    <linearGradient id="mk-name-grad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" />
+      <stop offset="35%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#f2c97d" />
+      <stop offset="100%" stop-color="#00e5ff" />
+      <animate attributeName="x1" values="0%;-100%;0%" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="200%;100%;200%" dur="6s" repeatCount="indefinite" />
+    </linearGradient>
+
+    
+    
+    <linearGradient id="mk-crimson" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#8c1824" />
+      <stop offset="32%" stop-color="#5e0d16" />
+      <stop offset="72%" stop-color="#33050b" />
+      <stop offset="100%" stop-color="#190205" />
+    </linearGradient>
+
+    <radialGradient id="mk-helmet-dome" cx="44%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#a82634" />
+      <stop offset="35%" stop-color="#610e17" />
+      <stop offset="78%" stop-color="#2b0409" />
+      <stop offset="100%" stop-color="#140204" />
+    </radialGradient>
+
+    <linearGradient id="mk-chest-sheen" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#9e202d" />
+      <stop offset="38%" stop-color="#5c0d16" />
+      <stop offset="75%" stop-color="#2a0409" />
+      <stop offset="100%" stop-color="#160205" />
+    </linearGradient>
+
+    
+    <linearGradient id="mk-gold-face" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#b88e4c" />
+      <stop offset="28%" stop-color="#f5dfb0" />
+      <stop offset="52%" stop-color="#d4ad69" />
+      <stop offset="78%" stop-color="#8c6430" />
+      <stop offset="100%" stop-color="#523716" />
+    </linearGradient>
+
+    <radialGradient id="mk-gold-cheek-l" cx="28%" cy="34%" r="55%">
+      <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.72" />
+      <stop offset="48%" stop-color="#e3be78" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#3b240b" stop-opacity="0.45" />
+    </radialGradient>
+
+    <linearGradient id="mk-gold-chin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87612d" />
+      <stop offset="42%" stop-color="#f2d9a2" />
+      <stop offset="68%" stop-color="#c99f5b" />
+      <stop offset="100%" stop-color="#4d3213" />
+    </linearGradient>
+
+    <linearGradient id="mk-gold-side-shade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#261607" stop-opacity="0.72" />
+      <stop offset="22%" stop-color="#261607" stop-opacity="0" />
+      <stop offset="78%" stop-color="#261607" stop-opacity="0" />
+      <stop offset="100%" stop-color="#261607" stop-opacity="0.72" />
+    </linearGradient>
+
+    
+    <linearGradient id="mk-steel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b0bac7" />
+      <stop offset="45%" stop-color="#5a6573" />
+      <stop offset="100%" stop-color="#1b2029" />
+    </linearGradient>
+
+    
+    <radialGradient id="mk-arc-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="35%" stop-color="#aef8ff" />
+      <stop offset="65%" stop-color="#00d8ff" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#00d8ff" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="mk-vf-fade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#070a12" stop-opacity="0" />
+      <stop offset="68%" stop-color="#070a12" stop-opacity="0.86" />
+      <stop offset="100%" stop-color="#070a12" stop-opacity="1" />
+    </linearGradient>
+
+    <linearGradient id="mk-scan-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0" />
+      <stop offset="85%" stop-color="#00e5ff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.85" />
+    </linearGradient>
+
+    
+    <pattern id="mk-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#00e5ff" fill-opacity="0.10" />
+    </pattern>
+
+    
+    <filter id="mk-eye-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="mk-soft-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" />
+    </filter>
+
+    <clipPath id="mk-vf-clip">
+      <rect x="548" y="24" width="324" height="262" rx="12" />
+    </clipPath>
+
+    <clipPath id="mk-scan-clip">
+      <rect x="548" y="56" width="324" height="202" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mk-sans { font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+    .mk-mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+    .mk-reveal { animation: mkFadeUp 0.7s ease-out both; }
+    @keyframes mkFadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .mk-blink { animation: mkBlink 1.2s steps(2, start) infinite; }
+    @keyframes mkBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.15; }
+    }
+
+    .mk-pulse { animation: mkPulse 2.6s ease-in-out infinite; }
+    @keyframes mkPulse {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+
+    /* Cycling Roles */
+    .mk-role-1 { opacity: 1; animation: mkCycle1 9s infinite; }
+    .mk-role-2 { opacity: 0; animation: mkCycle2 9s infinite; }
+    .mk-role-3 { opacity: 0; animation: mkCycle3 9s infinite; }
+
+    @keyframes mkCycle1 {
+      0%, 28%   { opacity: 1; transform: translateY(0); }
+      33%, 95%  { opacity: 0; transform: translateY(-6px); }
+      100%      { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes mkCycle2 {
+      0%, 31%   { opacity: 0; transform: translateY(6px); }
+      35%, 61%  { opacity: 1; transform: translateY(0); }
+      66%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes mkCycle3 {
+      0%, 64%   { opacity: 0; transform: translateY(6px); }
+      68%, 94%  { opacity: 1; transform: translateY(0); }
+      100%      { opacity: 0; transform: translateY(-6px); }
+    }
+
+    /* HUD Rotations */
+    .mk-spin-cw  { animation: mkSpinCW 24s linear infinite; }
+    .mk-spin-ccw { animation: mkSpinCCW 15s linear infinite; }
+    @keyframes mkSpinCW  { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes mkSpinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+
+    /* Subtle Breathing Float */
+    .mk-float { animation: mkFloat 4.5s ease-in-out infinite; }
+    @keyframes mkFloat {
+      0%, 100% { transform: translateY(0px); }
+      50%      { transform: translateY(-3px); }
+    }
+
+    /* Eye &amp; Clavicle Power-Up */
+    .mk-eyes { animation: mkEyes 4s ease-in-out infinite; }
+    @keyframes mkEyes {
+      0%, 100% { opacity: 0.78; }
+      15%, 70% { opacity: 1; }
+      84%      { opacity: 0.42; }
+    }
+
+    /* Hologram Scanline */
+    .mk-scan { animation: mkScan 4s linear infinite; }
+    @keyframes mkScan {
+      0%   { transform: translateY(-28px); opacity: 0; }
+      10%  { opacity: 1; }
+      85%  { opacity: 1; }
+      100% { transform: translateY(215px); opacity: 0; }
+    }
+
+    /* Scrubber Bar */
+    .mk-scrub { animation: mkScrub 4s linear infinite; }
+    @keyframes mkScrub {
+      0%   { transform: scaleX(0.03); }
+      100% { transform: scaleX(1); }
+    }
+  </style>
+
+  
+  <rect width="900" height="310" rx="18" fill="url(#mk-bg)" />
+  <rect width="900" height="310" rx="18" fill="url(#mk-dots)" />
+  <rect width="900" height="310" rx="18" fill="url(#mk-glow-cyan)" />
+  <rect width="900" height="310" rx="18" fill="url(#mk-glow-red)" />
+  <rect x="1" y="1" width="898" height="308" rx="17" fill="none" stroke="url(#mk-border)" stroke-width="1.5" />
+
+  
+  <path d="M 16 38 L 16 18 L 36 18" fill="none" stroke="#00e5ff" stroke-width="1.5" stroke-opacity="0.5" />
+  <path d="M 16 272 L 16 292 L 36 292" fill="none" stroke="#b81d2a" stroke-width="1.5" stroke-opacity="0.55" />
+
+  
+  <g class="mk-reveal">
+    
+    <rect x="36" y="34" width="276" height="26" rx="13" fill="#00e5ff" fill-opacity="0.08" stroke="#00e5ff" stroke-opacity="0.38" stroke-width="1" />
+    <circle cx="51" cy="47" r="4" fill="#00e5ff" class="mk-pulse" filter="url(#mk-eye-glow)" />
+    <text x="63" y="51" fill="#9ef7ff" font-size="10.5" font-weight="600" letter-spacing="1.1" class="mk-mono">STARK INITIATIVE // OPEN TO COLLABS</text>
+
+    
+    <text x="38" y="92" fill="#f2c97d" font-size="12" font-weight="600" letter-spacing="1.4" class="mk-mono">J.A.R.V.I.S. // INTRODUCING</text>
+    <rect x="252" y="81" width="7" height="12" fill="#00e5ff" class="mk-blink" />
+
+    
+    <text x="36" y="138" fill="url(#mk-name-grad)" font-size="37" font-weight="800" letter-spacing="-0.5" class="mk-sans">Vishal Vishwakarma</text>
+
+    
+    <g transform="translate(38, 172)">
+      <text x="0" y="0" fill="#00e5ff" font-size="15.5" font-weight="600" class="mk-mono mk-role-1">▸ AI &amp; Machine Learning Engineer</text>
+      <text x="0" y="0" fill="#f2c97d" font-size="15.5" font-weight="600" class="mk-mono mk-role-2">▸ Full-Stack &amp; Cloud Developer</text>
+      <text x="0" y="0" fill="#ff5e62" font-size="15.5" font-weight="600" class="mk-mono mk-role-3">▸ Automation, BI &amp; IoT Builder</text>
+    </g>
+
+    
+    <text x="38" y="206" fill="#9fb0c8" font-size="13.5" class="mk-sans">Building AI agents, full-stack web platforms &amp; industrial automations.</text>
+    <line x1="38" y1="224" x2="495" y2="224" stroke="#00e5ff" stroke-opacity="0.16" stroke-width="1" />
+
+    
+    <g transform="translate(36, 240)">
+      <rect width="134" height="30" rx="8" fill="#131929" stroke="#00e5ff" stroke-opacity="0.24" stroke-width="1" />
+      <path d="M16 10.5a4.5 4.5 0 0 0-4.5 4.5c0 3.2 4.5 7.5 4.5 7.5s4.5-4.3 4.5-7.5a4.5 4.5 0 0 0-4.5-4.5zm0 6.1a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z" fill="#00e5ff" />
+      <text x="29" y="19.5" fill="#d8e4f2" font-size="11.5" font-weight="600" class="mk-sans">Bengaluru, IN</text>
+    </g>
+
+    <g transform="translate(180, 240)">
+      <rect width="124" height="30" rx="8" fill="#131929" stroke="#d8b26e" stroke-opacity="0.30" stroke-width="1" />
+      <path d="M16 9.5l5 2v3.6c0 3.2-2.1 6-5 7-2.9-1-5-3.8-5-7v-3.6l5-2z" fill="none" stroke="#f2c97d" stroke-width="1.4" />
+      <text x="29" y="19.5" fill="#d8e4f2" font-size="11.5" font-weight="600" class="mk-sans">Volvo Group</text>
+    </g>
+
+    <g transform="translate(314, 240)">
+      <rect width="136" height="30" rx="8" fill="#131929" stroke="#b81d2a" stroke-opacity="0.42" stroke-width="1" />
+      <polygon points="16,9.5 11.5,16.5 15.5,16.5 14,22.5 20.5,14.5 16.5,14.5" fill="#ff5e62" />
+      <text x="29" y="19.5" fill="#d8e4f2" font-size="11.5" font-weight="600" class="mk-sans">Azure AI-102</text>
+    </g>
+  </g>
+
+  
+  <rect x="548" y="24" width="324" height="262" rx="12" fill="#070a12" stroke="#00e5ff" stroke-opacity="0.22" stroke-width="1" />
+
+  <g clip-path="url(#mk-vf-clip)">
+    
+    <g transform="translate(710, 146)">
+      <g class="mk-spin-cw">
+        <circle r="110" fill="none" stroke="#00e5ff" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="14 8 3 8" />
+        <circle r="101" fill="none" stroke="#d8b26e" stroke-opacity="0.16" stroke-width="1.2" stroke-dasharray="36 62" />
+      </g>
+      <g class="mk-spin-ccw">
+        <circle r="85" fill="none" stroke="#00e5ff" stroke-opacity="0.28" stroke-width="1.3" stroke-dasharray="22 18 5 18" />
+        <line x1="-94" y1="0" x2="-80" y2="0" stroke="#00e5ff" stroke-opacity="0.45" stroke-width="1.4" />
+        <line x1="80" y1="0" x2="94" y2="0" stroke="#00e5ff" stroke-opacity="0.45" stroke-width="1.4" />
+      </g>
+    </g>
+
+    
+    <g transform="translate(710, 142) scale(0.88)">
+      <g class="mk-float">
+
+        
+        
+        <path d="M -178 168 L -162 118 C -132 100, -90 88, -50 74 L 50 74 C 90 88, 132 100, 162 118 L 178 168 Z" fill="url(#mk-chest-sheen)" stroke="#0f0204" stroke-width="1.5" />
+
+        
+        <path d="M -172 166 L -158 122 C -144 114, -126 112, -116 124 L -112 166 Z" fill="url(#mk-gold-face)" opacity="0.92" />
+        <path d="M 172 166 L 158 122 C 144 114, 126 112, 116 124 L 112 166 Z" fill="url(#mk-gold-face)" opacity="0.92" />
+        
+        <path d="M -154 117 C -134 108, -114 110, -104 128 L -98 166" fill="none" stroke="url(#mk-steel)" stroke-width="5" stroke-linecap="round" />
+        <path d="M 154 117 C 134 108, 114 110, 104 128 L 98 166" fill="none" stroke="url(#mk-steel)" stroke-width="5" stroke-linecap="round" />
+
+        
+        <path d="M -112 108 L -94 94 L -56 84 L -48 100 L -88 120 Z" fill="url(#mk-steel)" stroke="#131720" stroke-width="1.2" />
+        <path d="M 112 108 L 94 94 L 56 84 L 48 100 L 88 120 Z" fill="url(#mk-steel)" stroke="#131720" stroke-width="1.2" />
+
+        
+        <g class="mk-eyes" filter="url(#mk-eye-glow)">
+          <polygon points="-88,104 -70,96 -74,108" fill="#ffffff" />
+          <polygon points="88,104 70,96 74,108" fill="#ffffff" />
+        </g>
+
+        
+        <path d="M -68 85 L -55 77 L -51 92 L -63 98 Z" fill="url(#mk-gold-chin)" opacity="0.88" />
+        <path d="M 68 85 L 55 77 L 51 92 L 63 98 Z" fill="url(#mk-gold-chin)" opacity="0.88" />
+
+        
+        <path d="M -102 166 C -106 138, -94 118, -62 110 L -26 116 L -20 134 L -24 166 Z" fill="url(#mk-crimson)" stroke="#1c0205" stroke-width="1.2" />
+        <path d="M 102 166 C 106 138, 94 118, 62 110 L 26 116 L 20 134 L 24 166 Z" fill="url(#mk-crimson)" stroke="#1c0205" stroke-width="1.2" />
+        
+        <path d="M -92 140 C -84 124, -64 116, -42 118 C -56 125, -74 134, -84 150 Z" fill="#c73c4b" opacity="0.28" />
+        <path d="M 92 140 C 84 124, 64 116, 42 118 C 56 125, 74 134, 84 150 Z" fill="#c73c4b" opacity="0.22" />
+
+        
+        <path d="M -32 96 L -18 112 L 18 112 L 32 96 L 24 122 L -24 122 Z" fill="url(#mk-steel)" stroke="#141923" stroke-width="1" />
+
+        
+        <polygon points="-24,132 24,132 29,146 0,164 -29,146" fill="url(#mk-steel)" stroke="#0c1018" stroke-width="1.5" />
+        <circle cx="0" cy="146" r="24" fill="url(#mk-arc-glow)" class="mk-pulse" />
+        <polygon points="-16,136 16,136 19,145 0,157 -19,145" fill="#9ff7ff" filter="url(#mk-eye-glow)" class="mk-pulse" />
+        <polygon points="-9,139 9,139 11,145 0,152 -11,145" fill="#ffffff" />
+
+        
+        <path d="M -38 42 L 38 42 L 46 84 C 34 98, 18 108, 0 110 C -18 108, -34 98, -46 84 Z" fill="url(#mk-crimson)" stroke="#170204" stroke-width="1.2" />
+        
+        <path d="M -34 52 C -26 70, -18 86, -12 104" fill="none" stroke="#1b0205" stroke-width="2" />
+        <path d="M 34 52 C 26 70, 18 86, 12 104" fill="none" stroke="#1b0205" stroke-width="2" />
+        <path d="M -24 58 C -16 74, -10 88, -6 105" fill="none" stroke="#9c2430" stroke-width="1" opacity="0.45" />
+        <path d="M 24 58 C 16 74, 10 88, 6 105" fill="none" stroke="#9c2430" stroke-width="1" opacity="0.45" />
+        
+        <path d="M -20 68 Q 0 74 20 68" fill="none" stroke="#1a0205" stroke-width="1.6" />
+        <path d="M -18 80 Q 0 86 18 80" fill="none" stroke="#1a0205" stroke-width="1.6" />
+        <path d="M -14 92 Q 0 97 14 92" fill="none" stroke="#1a0205" stroke-width="1.6" />
+        
+        <path d="M -34 44 L 34 44 L 28 65 Q 0 74 -28 65 Z" fill="#070102" opacity="0.65" />
+
+        
+        
+        <path d="M 0 -98
+                 C 27 -98, 43 -81, 46 -52
+                 C 48 -30, 50 -10, 47 10
+                 C 44 26, 36 42, 26 52
+                 C 18 59, 10 62, 0 62
+                 C -10 62, -18 59, -26 52
+                 C -36 42, -44 26, -47 10
+                 C -50 -10, -48 -30, -46 -52
+                 C -43 -81, -27 -98, 0 -98 Z" fill="url(#mk-helmet-dome)" stroke="#120204" stroke-width="1.2" />
+
+        
+        <ellipse cx="-6" cy="-84" rx="22" ry="7" fill="#d95968" opacity="0.22" filter="url(#mk-soft-blur)" />
+
+        
+        <path d="M -46 -46 L -41 -41 L -40 -6 L -45 -10 C -47 -22, -47 -35, -46 -46 Z" fill="url(#mk-steel)" stroke="#12161f" stroke-width="0.8" />
+        <path d="M 46 -46 L 41 -41 L 40 -6 L 45 -10 C 47 -22, 47 -35, 46 -46 Z" fill="url(#mk-steel)" stroke="#12161f" stroke-width="0.8" />
+        
+        <path d="M -45 10 C -41 25, -34 39, -24 49 L -20 44 C -29 33, -36 18, -40 4 Z" fill="#a83240" opacity="0.35" />
+        <path d="M 45 10 C 41 25, 34 39, 24 49 L 20 44 C 29 33, 36 18, 40 4 Z" fill="#a83240" opacity="0.25" />
+
+        
+        <path d="M -29 -81
+                 C -21 -81, -15 -68, -10 -55
+                 L 10 -55
+                 C 15 -68, 21 -81, 29 -81
+                 C 37 -79, 41 -62, 42 -42
+                 L 44 -18
+                 L 40 -3
+                 C 37 15, 30 31, 20 43
+                 L 14 33
+                 L -14 33
+                 L -20 43
+                 C -30 31, -37 15, -40 -3
+                 L -44 -18
+                 L -42 -42
+                 C -41 -62, -37 -79, -29 -81 Z" fill="url(#mk-gold-face)" stroke="#2b1908" stroke-width="1" />
+
+        
+        <path d="M -29 -81 C -21 -81, -15 -68, -10 -55 L 10 -55 C 15 -68, 21 -81, 29 -81 C 37 -79, 41 -62, 42 -42 L 44 -18 L 40 -3 C 37 15, 30 31, 20 43 L 14 33 L -14 33 L -20 43 C -30 31, -37 15, -40 -3 L -44 -18 L -42 -42 C -41 -62, -37 -79, -29 -81 Z" fill="url(#mk-gold-side-shade)" />
+
+        
+        <path d="M -26 -74 C -20 -66, -16 -52, -16 -36 C -26 -38, -34 -44, -36 -56 C -36 -66, -32 -74, -26 -74 Z" fill="#fff6db" opacity="0.34" />
+        <path d="M 26 -74 C 20 -66, 16 -52, 16 -36 C 26 -38, 34 -44, 36 -56 C 36 -66, 32 -74, 26 -74 Z" fill="#fff6db" opacity="0.22" />
+        <path d="M -35 0 C -28 2, -18 8, -15 24 C -24 22, -31 12, -35 0 Z" fill="#fff2cc" opacity="0.28" />
+        <path d="M 35 0 C 28 2, 18 8, 15 24 C 24 22, 31 12, 35 0 Z" fill="#fff2cc" opacity="0.20" />
+
+        
+        <path d="M -8 -14 L 8 -14 L 11 26 L -11 26 Z" fill="#4f3314" opacity="0.16" />
+        <path d="M -1 -16 L 1 -16 L 3 24 L -3 24 Z" fill="#fff4d6" opacity="0.16" />
+
+        
+        <path d="M -43 -19 L -11 -11 L 11 -11 L 43 -19 L 41 -14 L 11 -7 L -11 -7 L -41 -14 Z" fill="#2e1b09" opacity="0.65" />
+
+        
+        <path d="M -14 34 L 14 34 L 20 44 L 14 53 L -14 53 L -20 44 Z" fill="url(#mk-gold-chin)" stroke="#241406" stroke-width="1" />
+        
+        <polygon points="-8,37 8,37 10,49 -10,49" fill="#fff5d9" opacity="0.26" />
+        
+        <path d="M -14 53 L 14 53 L 9 60 L -9 60 Z" fill="#3d080f" stroke="#140204" stroke-width="0.9" />
+
+        
+        <path d="M -21 43 L -14 33 L 14 33 L 21 43" fill="none" stroke="#1b0e04" stroke-width="1.8" stroke-linejoin="round" />
+        
+        <path d="M -42 -21 L -36 -16 M 42 -21 L 36 -16" stroke="#3b230c" stroke-width="1.1" opacity="0.7" />
+        <path d="M -38 -2 L -25 18 L -20 43 M 38 -2 L 25 18 L 20 43" fill="none" stroke="#452b10" stroke-width="0.9" opacity="0.45" />
+
+        
+        
+        <polygon points="-37,-15 -12,-10 -14,-2 -34,-5" fill="#080d14" />
+        <polygon points="37,-15 12,-10 14,-2 34,-5" fill="#080d14" />
+
+        
+        <g class="mk-eyes" filter="url(#mk-eye-glow)">
+          <polygon points="-35,-13.5 -14,-9.5 -15.5,-3.8 -32.5,-6.2" fill="#8df4ff" />
+          <polygon points="35,-13.5 14,-9.5 15.5,-3.8 32.5,-6.2" fill="#8df4ff" />
+          <polygon points="-32,-12 -16,-9 -17,-5 -30,-6.8" fill="#ffffff" />
+          <polygon points="32,-12 16,-9 17,-5 30,-6.8" fill="#ffffff" />
+        </g>
+
+      </g>
+    </g>
+
+    
+    <g clip-path="url(#mk-scan-clip)">
+      <g class="mk-scan">
+        <rect x="548" y="56" width="324" height="22" fill="url(#mk-scan-grad)" />
+        <line x1="548" y1="78" x2="872" y2="78" stroke="#00e5ff" stroke-width="1.2" stroke-opacity="0.85" />
+      </g>
+    </g>
+
+    
+    <rect x="548" y="218" width="324" height="70" fill="url(#mk-vf-fade)" />
+  </g>
+
+  
+  <g fill="none" stroke="#00e5ff" stroke-width="2" stroke-linecap="square">
+    <path d="M 558 44 L 558 34 L 568 34" />
+    <path d="M 852 34 L 862 34 L 862 44" />
+    <path d="M 558 266 L 558 276 L 568 276" />
+    <path d="M 852 276 L 862 276 L 862 266" />
+  </g>
+
+  
+  <circle cx="574" cy="46" r="3.5" fill="#e62429" class="mk-blink" />
+  <text x="584" y="50" fill="#e2f1ff" font-size="9.5" font-weight="700" letter-spacing="1" class="mk-mono">HUD // LIVE</text>
+  <text x="854" y="50" text-anchor="end" fill="#00e5ff" fill-opacity="0.78" font-size="9.5" letter-spacing="0.8" class="mk-mono">MARK_85.hud</text>
+
+  
+  <text x="568" y="264" fill="#9fb0c8" font-size="9" letter-spacing="0.8" class="mk-mono">ARC_CORE: 98.4%</text>
+  <text x="852" y="264" text-anchor="end" fill="#f2c97d" font-size="9" letter-spacing="0.8" class="mk-mono">SYS: NOMINAL</text>
+  <rect x="568" y="271" width="284" height="3" rx="1.5" fill="#1e293b" />
+  <g transform="translate(568, 271)">
+    <rect width="284" height="3" rx="1.5" fill="#00e5ff" class="mk-scrub" />
+  </g>
+</svg>

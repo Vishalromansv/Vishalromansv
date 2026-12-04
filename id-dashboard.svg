@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" aria-label="Level 7 Stark Clearance Badge and Mission Telemetry">
+  <defs>
+    <linearGradient id="id-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080a11" />
+      <stop offset="55%" stop-color="#0d111d" />
+      <stop offset="100%" stop-color="#07090f" />
+    </linearGradient>
+
+    <linearGradient id="id-card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141c2f" />
+      <stop offset="50%" stop-color="#0b101d" />
+      <stop offset="100%" stop-color="#190c14" />
+    </linearGradient>
+
+    <linearGradient id="id-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#f2c97d" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#b81d2a" stop-opacity="0.72" />
+    </linearGradient>
+
+    <linearGradient id="id-lanyard" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7a0d16" />
+      <stop offset="50%" stop-color="#c41926" />
+      <stop offset="100%" stop-color="#690a12" />
+    </linearGradient>
+
+    <linearGradient id="id-chip-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe7a3" />
+      <stop offset="50%" stop-color="#d4a34a" />
+      <stop offset="100%" stop-color="#875d1b" />
+    </linearGradient>
+
+    <linearGradient id="id-holo-foil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0" />
+      <stop offset="44%" stop-color="#00e5ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="56%" stop-color="#f2c97d" stop-opacity="0" />
+      <stop offset="100%" stop-color="#f2c97d" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="id-bar-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00a8cc" />
+      <stop offset="100%" stop-color="#00e5ff" />
+    </linearGradient>
+    <linearGradient id="id-bar-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c99438" />
+      <stop offset="100%" stop-color="#f2c97d" />
+    </linearGradient>
+    <linearGradient id="id-bar-3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a81622" />
+      <stop offset="100%" stop-color="#ff5e62" />
+    </linearGradient>
+    <linearGradient id="id-bar-4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c4b5fd" />
+    </linearGradient>
+
+    <pattern id="id-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#00e5ff" fill-opacity="0.09" />
+    </pattern>
+
+    <clipPath id="id-badge-clip">
+      <rect x="-110" y="76" width="220" height="232" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .id-sans { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; }
+    .id-mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; }
+
+    .id-pendulum { animation: idSwing 6s ease-in-out infinite; }
+    @keyframes idSwing {
+      0%   { transform: rotate(-4.5deg); }
+      25%  { transform: rotate(3.8deg); }
+      50%  { transform: rotate(-2.5deg); }
+      75%  { transform: rotate(2.2deg); }
+      100% { transform: rotate(-4.5deg); }
+    }
+
+    .id-trace { stroke-dasharray: 70 250; animation: idTrace 3.5s linear infinite; }
+    @keyframes idTrace { from { stroke-dashoffset: 320; } to { stroke-dashoffset: 0; } }
+
+    .id-foil { animation: idFoil 4.5s ease-in-out infinite; }
+    @keyframes idFoil {
+      0%   { transform: translate(-180px, -120px); }
+      45%  { transform: translate(180px, 120px); }
+      100% { transform: translate(180px, 120px); }
+    }
+
+    .id-grow { animation: idGrow 1.4s ease-out both; }
+    @keyframes idGrow { from { transform: scaleX(0.05); } to { transform: scaleX(1); } }
+
+    .id-blink { animation: idBlink 1.5s ease-in-out infinite; }
+    @keyframes idBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+  </style>
+
+  
+  <rect x="0" y="14" width="276" height="302" rx="16" fill="url(#id-bg)" />
+  <rect x="0" y="14" width="276" height="302" rx="16" fill="url(#id-dots)" />
+  <rect x="1" y="15" width="274" height="300" rx="15" fill="none" stroke="#00e5ff" stroke-opacity="0.22" stroke-width="1.2" />
+
+  <g transform="translate(138, 0)">
+    <g class="id-pendulum">
+      
+      <rect x="-15" y="0" width="30" height="64" fill="url(#id-lanyard)" />
+      <line x1="-11" y1="0" x2="-11" y2="64" stroke="#f2c97d" stroke-opacity="0.45" stroke-width="1" />
+      <line x1="11" y1="0" x2="11" y2="64" stroke="#f2c97d" stroke-opacity="0.45" stroke-width="1" />
+      <text x="0" y="34" text-anchor="middle" fill="#ffe6e6" font-size="6.8" font-weight="700" letter-spacing="0.8" class="id-mono">STARK</text>
+      <text x="0" y="45" text-anchor="middle" fill="#f2c97d" font-size="6.2" font-weight="700" letter-spacing="0.6" class="id-mono">LVL-7</text>
+
+      
+      <rect x="-18" y="56" width="36" height="12" rx="3" fill="#64748b" stroke="#cbd5e1" stroke-width="1" />
+      <rect x="-8" y="66" width="16" height="14" rx="4" fill="#94a3b8" />
+
+      
+      <rect x="-110" y="76" width="220" height="232" rx="14" fill="url(#id-card-bg)" stroke="url(#id-border)" stroke-width="1.5" />
+
+      
+      <rect x="-22" y="83" width="44" height="6" rx="3" fill="#06080f" stroke="#475569" stroke-width="0.8" />
+
+      
+      <text x="-94" y="106" fill="#00e5ff" font-size="8.5" font-weight="700" letter-spacing="1.2" class="id-mono">STARK INDUSTRIES</text>
+      <rect x="44" y="95" width="50" height="16" rx="4" fill="#e62429" fill-opacity="0.22" stroke="#ff5e62" stroke-opacity="0.6" />
+      <text x="69" y="106" text-anchor="middle" fill="#ff8588" font-size="8.5" font-weight="700" class="id-mono">LVL 07</text>
+
+      
+      <rect x="-94" y="128" width="32" height="24" rx="4" fill="url(#id-chip-gold)" stroke="#5c3c0e" stroke-width="0.9" />
+      <line x1="-94" y1="140" x2="-62" y2="140" stroke="#5c3c0e" stroke-width="0.8" />
+      <line x1="-83" y1="128" x2="-83" y2="152" stroke="#5c3c0e" stroke-width="0.8" />
+      <line x1="-73" y1="128" x2="-73" y2="152" stroke="#5c3c0e" stroke-width="0.8" />
+
+      
+      <rect x="-46" y="118" width="92" height="74" rx="10" fill="#080d19" stroke="#1e293b" stroke-width="1.2" />
+      <rect x="-46" y="118" width="92" height="74" rx="10" fill="none" stroke="#00e5ff" stroke-width="1.8" class="id-trace" />
+      <circle cx="0" cy="155" r="24" fill="#00e5ff" fill-opacity="0.08" stroke="#00e5ff" stroke-opacity="0.55" stroke-width="1.4" />
+      <circle cx="0" cy="155" r="16" fill="none" stroke="#f2c97d" stroke-opacity="0.6" stroke-width="1.2" stroke-dasharray="6 4" />
+      <polygon points="0,142 12,162 -12,162" fill="#00e5ff" fill-opacity="0.25" stroke="#ffffff" stroke-width="1.4" />
+      <circle cx="0" cy="155" r="3.5" fill="#ffffff" />
+
+      
+      <text x="0" y="213" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="800" letter-spacing="0.4" class="id-sans">VISHAL VISHWAKARMA</text>
+      <text x="0" y="229" text-anchor="middle" fill="#00e5ff" font-size="9.5" font-weight="600" letter-spacing="0.8" class="id-mono">@VISHALROMANSV</text>
+      <text x="0" y="245" text-anchor="middle" fill="#9fb0c8" font-size="9" class="id-sans">AI / ML ENGINEER • FULL-STACK</text>
+
+      
+      <line x1="-94" y1="258" x2="94" y2="258" stroke="#00e5ff" stroke-opacity="0.18" stroke-width="1" />
+      <g fill="#cbd5e1" opacity="0.72" transform="translate(-82, 267)">
+        <rect x="0" width="3" height="22" /><rect x="6" width="1.5" height="22" /><rect x="11" width="4" height="22" />
+        <rect x="18" width="2" height="22" /><rect x="23" width="5" height="22" /><rect x="32" width="1.5" height="22" />
+        <rect x="37" width="3" height="22" /><rect x="44" width="2" height="22" /><rect x="50" width="4.5" height="22" />
+        <rect x="58" width="1.5" height="22" /><rect x="63" width="3.5" height="22" /><rect x="70" width="2" height="22" />
+        <rect x="76" width="5" height="22" /><rect x="85" width="2" height="22" /><rect x="91" width="3" height="22" />
+        <rect x="98" width="1.5" height="22" /><rect x="103" width="4.5" height="22" /><rect x="111" width="2" height="22" />
+        <rect x="117" width="3.5" height="22" /><rect x="124" width="2" height="22" /><rect x="130" width="4" height="22" />
+        <rect x="138" width="1.5" height="22" /><rect x="144" width="3" height="22" /><rect x="151" width="2" height="22" />
+        <rect x="157" width="5" height="22" />
+      </g>
+      <text x="0" y="301" text-anchor="middle" fill="#64748b" font-size="7.5" letter-spacing="2" class="id-mono">ID-85-BLR-2026</text>
+
+      
+      <g clip-path="url(#id-badge-clip)">
+        <rect x="-150" y="40" width="300" height="300" fill="url(#id-holo-foil)" class="id-foil" />
+      </g>
+    </g>
+  </g>
+
+  
+  <rect x="296" y="14" width="604" height="302" rx="16" fill="url(#id-bg)" />
+  <rect x="296" y="14" width="604" height="302" rx="16" fill="url(#id-dots)" />
+  <rect x="297" y="15" width="602" height="300" rx="15" fill="none" stroke="url(#id-border)" stroke-width="1.4" />
+
+  <text x="318" y="42" fill="#f2c97d" font-size="11.5" font-weight="700" letter-spacing="1.4" class="id-mono">MISSION TELEMETRY // FIELD STATS</text>
+  <rect x="790" y="27" width="88" height="22" rx="11" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.5" />
+  <circle cx="804" cy="38" r="3.5" fill="#34d399" class="id-blink" />
+  <text x="814" y="42" fill="#6ee7b7" font-size="9.5" font-weight="700" letter-spacing="0.8" class="id-mono">ACTIVE</text>
+
+  
+  <g transform="translate(318, 58)">
+    <rect width="131" height="62" rx="10" fill="#101626" stroke="#00e5ff" stroke-opacity="0.28" />
+    <text x="14" y="29" fill="#00e5ff" font-size="22" font-weight="800" class="id-mono">15+</text>
+    <text x="14" y="48" fill="#8ea3bd" font-size="9.5" font-weight="600" letter-spacing="0.8" class="id-mono">SHIPPED BUILDS</text>
+  </g>
+
+  <g transform="translate(461, 58)">
+    <rect width="131" height="62" rx="10" fill="#101626" stroke="#f2c97d" stroke-opacity="0.28" />
+    <text x="14" y="29" fill="#f2c97d" font-size="22" font-weight="800" class="id-mono">18+</text>
+    <text x="14" y="48" fill="#8ea3bd" font-size="9.5" font-weight="600" letter-spacing="0.8" class="id-mono">CORE STACK</text>
+  </g>
+
+  <g transform="translate(604, 58)">
+    <rect width="131" height="62" rx="10" fill="#101626" stroke="#ff5e62" stroke-opacity="0.34" />
+    <text x="14" y="29" fill="#ff5e62" font-size="22" font-weight="800" class="id-mono">AI-102</text>
+    <text x="14" y="48" fill="#8ea3bd" font-size="9.5" font-weight="600" letter-spacing="0.8" class="id-mono">AZURE AI CERT</text>
+  </g>
+
+  <g transform="translate(747, 58)">
+    <rect width="131" height="62" rx="10" fill="#101626" stroke="#a78bfa" stroke-opacity="0.34" />
+    <text x="14" y="29" fill="#c4b5fd" font-size="22" font-weight="800" class="id-mono">24/7</text>
+    <text x="14" y="48" fill="#8ea3bd" font-size="9.5" font-weight="600" letter-spacing="0.8" class="id-mono">BUILD MODE</text>
+  </g>
+
+  
+  <text x="318" y="144" fill="#8ea3bd" font-size="10" font-weight="700" letter-spacing="1.2" class="id-mono">COMBAT PROFICIENCY // PRIMARY DOMAINS</text>
+
+  <text x="318" y="167" fill="#dce8f7" font-size="11.5" font-weight="600" class="id-sans">Python, AI Agents &amp; ML</text>
+  <rect x="498" y="157" width="334" height="12" rx="6" fill="#141c2e" />
+  <g transform="translate(498, 157)"><rect width="314" height="12" rx="6" fill="url(#id-bar-1)" class="id-grow" /></g>
+  <text x="878" y="167" text-anchor="end" fill="#00e5ff" font-size="11" font-weight="700" class="id-mono">94%</text>
+
+  <text x="318" y="191" fill="#dce8f7" font-size="11.5" font-weight="600" class="id-sans">Power BI &amp; Automation</text>
+  <rect x="498" y="181" width="334" height="12" rx="6" fill="#141c2e" />
+  <g transform="translate(498, 181)"><rect width="300" height="12" rx="6" fill="url(#id-bar-2)" class="id-grow" /></g>
+  <text x="878" y="191" text-anchor="end" fill="#f2c97d" font-size="11" font-weight="700" class="id-mono">90%</text>
+
+  <text x="318" y="215" fill="#dce8f7" font-size="11.5" font-weight="600" class="id-sans">Next.js, FastAPI &amp; SQL</text>
+  <rect x="498" y="205" width="334" height="12" rx="6" fill="#141c2e" />
+  <g transform="translate(498, 205)"><rect width="294" height="12" rx="6" fill="url(#id-bar-3)" class="id-grow" /></g>
+  <text x="878" y="215" text-anchor="end" fill="#ff5e62" font-size="11" font-weight="700" class="id-mono">88%</text>
+
+  <text x="318" y="239" fill="#dce8f7" font-size="11.5" font-weight="600" class="id-sans">ESP32, RFID &amp; IoT</text>
+  <rect x="498" y="229" width="334" height="12" rx="6" fill="#141c2e" />
+  <g transform="translate(498, 229)"><rect width="274" height="12" rx="6" fill="url(#id-bar-4)" class="id-grow" /></g>
+  <text x="878" y="239" text-anchor="end" fill="#c4b5fd" font-size="11" font-weight="700" class="id-mono">82%</text>
+
+  
+  <rect x="318" y="258" width="560" height="40" rx="10" fill="#101626" stroke="#00e5ff" stroke-opacity="0.28" />
+  <circle cx="336" cy="278" r="4" fill="#00e5ff" class="id-blink" />
+  <text x="348" y="282" fill="#00e5ff" font-size="10.5" font-weight="700" letter-spacing="1" class="id-mono">NOW:</text>
+  <text x="386" y="282" fill="#dce8f7" font-size="11.5" class="id-sans">Scaling Roova booking platform &amp; prototyping UHF RFID asset trackers</text>
+</svg>
